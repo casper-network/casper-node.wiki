@@ -18,7 +18,7 @@ Staking tutorials:
 
 # Node operators
 - [Upgrade to Casper node v1.4.13](https://github.com/casper-network/casper-node/wiki/Upgrade-to-Casper-node-v1.4.13)
-- [Setting up a node on Mainnet using Ubuntu](https://github.com/casper-network/casper-node/wiki/Mainnet-Node-Installation-Instructions)
+- [Setting up a node on Mainnet using Ubuntu](https://github.com/casper-network/casper-node/wiki/Install-build-environment-on-RedHat---CentOS)
 - [Setting up a node using RedHat CentOS](https://github.com/casper-network/casper-node/wiki/Install-a-node-on-RedHat---CentOS)
 - [Bonding as a validator](https://github.com/casper-network/casper-node/wiki/Bonding-as-a-Validator)
 - [Recovering from validator ejection](https://github.com/casper-network/casper-node/wiki/Recover-from-Validator-Ejection)
