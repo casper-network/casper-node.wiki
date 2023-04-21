@@ -50,3 +50,7 @@ sudo systemctl start casper-node-launcher
 I noticed that the validator node shows no round length until an Era transition occurs.  It is not ejected, but it does not continue to receive rewards until the next era.   So if there is a choice for when to do this, you want to time it to just before the era ends.
 
 It seems you lose all rewards from the point of the switch till the end of that Era.  Rewards are then normal in the next Era.
+
+# Permissions
+
+Make sure permissions are good.  `/etc/casper/node_util.py` has methods to check and fix file permissions after moves.
