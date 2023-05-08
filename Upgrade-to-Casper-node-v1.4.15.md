@@ -3,16 +3,16 @@ We are requesting that all Casper Mainnet participants stage the upgrade of thei
 
 DO NOT restart the node, only run the commands provided. The upgrade will automatically occur at the activation point.
 
-## 1.4.13 Release
-This includes more efficient branching protection which lowers gas costs on the network.
+## 1.4.15 Release
+This includes tip reorganization to speed up joining with future 1.5.x release. 
 
-For this upgrade to protocol version 1.4.13, the activation point is `Era 8396`, which will be approximately around:
+For this upgrade to protocol version 1.4.15, the activation point is `Era 9246`, which will be approximately around:
 
- * 2023-03-02 13:42 UTC
- * 2023-03-02 05:42 PST
- * 2023-03-02 08:42 EST
- * 2023-03-02 14:42 CEST
- * 2023-03-02 21:42 HKST
+* 2023-05-12 11:50 UTC
+* 2023-05-12 04:50 US/PACIFIC
+* 2023-05-12 07:50 US/EASTERN
+* 2023-05-12 13:50 EUROPE/ZURICH
+* 2023-05-12 19:50 ASIA/HONG_KONG
 
 # Upgrade Staging Instructions
 
@@ -20,11 +20,11 @@ The process to upgrade your node is very straightforward. Log in to your node, a
 
 1. Before running the upgrade, view the script with this command (optional):
 
-    `curl -s genesis.casperlabs.io/casper/1_4_13/stage_upgrade.sh`
+    `curl -s genesis.casperlabs.io/casper/1_4_15/stage_upgrade.sh`
 
 2. Download and execute the upgrade:
 
-    `cd ~; curl -sSf genesis.casperlabs.io/casper/1_4_13/stage_upgrade.sh | sudo bash -`
+    `cd ~; curl -sSf genesis.casperlabs.io/casper/1_4_15/stage_upgrade.sh | sudo bash -`
 
 # Verifying Successful Staging
 
@@ -36,8 +36,8 @@ You should expect this output if properly staged, prior to upgrading:
 
     $ curl -s localhost:8888/status | jq .next_upgrade
     {
-      "activation_point": 8396,
-      "protocol_version": "1.4.13"
+      "activation_point": 9246,
+      "protocol_version": "1.4.15"
     }
 
 
