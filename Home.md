@@ -1,29 +1,29 @@
-Welcome to the Casper Network wiki!
+Welcome to the Casper Network Wiki!
 
 The Casper Node is the first node client of the Casper Network. The documentation is still coming online; please feel free to file issues against docs if you find a problem.
 
 # All audiences
 - Casper Network: https://casper.network/en/network
-- CasperLabs: https://casperlabs.io/
-- Community guides maintained by Make: https://docs.cspr.community/
-- Grants: https://www.devxdao.com/
+- Casper Labs: https://casperlabs.io/
+- Community How-To Guides: https://docs.cspr.community/
+- Grants: https://casper.network/en-us/lp/accelerate-grant-program
 - Twitter: https://twitter.com/Casper_Network
 - Discord: https://discord.com/invite/Q38s3Vh
 - Telegram: https://t.me/casperblockchain
 
-Staking tutorials:
-- [Staking video tutorial](https://www.youtube.com/watch?v=4C7L5lS284c)
-- [Staking written tutorial](https://casper.network/network/blog/how-to-stake-your-cspr)
+Delegating tokens to a validator:
+- [Delegating Tokens with a Block Explorer](https://docs.casper.network/users/delegate-ui/)
+- [Delegating with Ledger Devices](https://docs.casper.network/users/staking-ledger/)
 - [How to generate a public key from your secret_key.pem file](https://github.com/casper-network/casper-node/wiki/ed25519-public-keys-from-secret_key.pem)
 
 # Node operators
 - [Upgrade to Casper node v1.4.15](https://github.com/casper-network/casper-node/wiki/Upgrade-to-Casper-node-v1.4.15)
-- [Bonding as a validator](https://github.com/casper-network/casper-node/wiki/Bonding-as-a-Validator)
-- [Recovering from validator ejection](https://github.com/casper-network/casper-node/wiki/Recover-from-Validator-Ejection)
-- [Setup a non-root user for a node](https://github.com/casper-network/casper-node/wiki/Setup-non-root-user-for-node)
-- [Increasing default nofile HARD limit for a node](https://github.com/casper-network/casper-node/wiki/Increasing-default-nofile-HARD-limit-for-a-node)
-- [FAQs for operators](https://github.com/casper-network/casper-node/wiki/Node-operators-FAQs/)
+- [Bonding as a validator](https://docs.casper.network/operators/becoming-a-validator/bonding/)
+- [Recovering from validator ejection](https://docs.casper.network/operators/becoming-a-validator/recovering/)
+- [Setup a non-root user for a node](https://docs.casper.network/operators/setup/non-root-user/)
+- [Increasing default nofile HARD limit for a node](https://docs.casper.network/operators/setup/open-files/)
+- [FAQs for operators](https://support.casperlabs.io/hc/en-gb/sections/6960448246683-Node-Operation-FAQ)
 
 # DApp Developers
 - [Important links](https://github.com/casper-network/casper-node/wiki/Important-Links-for-Developers)
-- [Casper RPC API](http://casper-rpc-docs.s3-website-us-east-1.amazonaws.com/)
+- [The Casper Serialization Standard](https://docs.casper.network/concepts/serialization-standard/)
