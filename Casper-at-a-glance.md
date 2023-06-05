@@ -17,7 +17,7 @@
 
 * [Development Prerequisites](https://docs.casper.network/developers/prerequisites/) - Launch your development environment to begin building on Casper
 * [Create smart contracts](https://docs.casper.network/writing-contracts/) - Write, deploy, and query your smart contracts in your IDE, or on a local, private, or public blockchain
-* [Explore the tutorials](hhttps://docs.casper.network/resources/tutorials/) - Implement cross-contract communication, two-party multi-signature deploys, or try an upgrade with step-by-step guides
+* [Explore the tutorials](https://docs.casper.network/resources/tutorials/) - Implement cross-contract communication, two-party multi-signature deploys, or try an upgrade with step-by-step guides
 
 **Technology:**
 
