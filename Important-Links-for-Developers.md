@@ -5,7 +5,7 @@ The following links are essential for dApp development on the Casper Network.
    * [Building dApps](https://docs.casper.network/developers/dapps/)
    * [Interacting with the Blockchain](https://docs.casper.network/developers/cli/)
    * [Upgrade your contracts](https://docs.casper.network/resources/tutorials/beginner/upgrade-contract/) to add new features and evolve your business requirements
-   * [Tutorials](hhttps://docs.casper.network/resources/tutorials/) - Implement cross-contract communication, two-party multi-signature deploys, or try an upgrade with step-by-step guides
+   * [Tutorials](https://docs.casper.network/resources/tutorials/) - Implement cross-contract communication, two-party multi-signature deploys, or try an upgrade with step-by-step guides
 * Advanced account management enabling multi-signature transactions
   * [Accounts and Cryptographic Keys](https://docs.casper.network/concepts/accounts-and-keys/)
   * [Two-Party Multi-Signature Deploys](https://docs.casper.network/resources/tutorials/advanced/two-party-multi-sig/)
