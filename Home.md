@@ -27,3 +27,4 @@ Delegating tokens to a validator:
 # DApp Developers
 - [Important links](https://github.com/casper-network/casper-node/wiki/Important-Links-for-Developers)
 - [The Casper Serialization Standard](https://docs.casper.network/concepts/serialization-standard/)
+- [The Casper JSON-RPC API](https://docs.casper.network/developers/json-rpc/)
