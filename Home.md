@@ -17,7 +17,7 @@ Delegating tokens to a validator:
 - [How to generate a public key from your secret_key.pem file](https://github.com/casper-network/casper-node/wiki/ed25519-public-keys-from-secret_key.pem)
 
 # Node operators
-- [Upgrade to Casper node v1.4.15](https://github.com/casper-network/casper-node/wiki/Upgrade-to-Casper-node-v1.4.15)
+- [Upgrade to Casper node v1.5.2](https://github.com/casper-network/casper-node/wiki/Upgrade-to-Casper-node-v1.5.2)
 - [Bonding as a validator](https://docs.casper.network/operators/becoming-a-validator/bonding/)
 - [Recovering from validator ejection](https://docs.casper.network/operators/becoming-a-validator/recovering/)
 - [Setup a non-root user for a node](https://docs.casper.network/operators/setup/non-root-user/)
