@@ -35,6 +35,17 @@ Details are on [docs.casper.network](https://docs.casper.network/operators/setup
 
     `cd ~; curl -sSf genesis.casperlabs.io/casper/1_5_3/stage_upgrade.sh | sudo bash -`
 
+# Verify no IPv6 address in config.toml
+
+Older scripts in `casper-node-launcher` prior to `1.0.4` changed to return IPv6 addresses.  If you have this enabled on your server and have not updated it is possible that automatic generation of IP address is wrong.
+
+You can grep the config file to look at what is set with `grep -R public_address /etc/casper/1_5_3/config.toml`
+
+    $ grep -R public_address /etc/casper/1_5_3/config.toml
+    public_address = '3.141.141.131:0'
+
+Notice a normal IPv4 address in the format `XXX.XXX.XXX.XXX:0`.  If you see something like `2b02:c307:2042:360::1:0` then you have a bad IP.  Edit `/etc/casper/1_5_3/config.toml` and change `public_address` to hold your nodes public IP and don't forget the trailing `:0`.
+
 # Verifying Successful Staging
 
 After you have successfully executed the above commands, **wait a few minutes for a new block to be issued before checking** that your node is correctly staged with the upgrade. After a few minutes, take a look at your status end-point, as follows:
@@ -48,6 +59,5 @@ You should expect this output if properly staged, prior to upgrading:
       "activation_point": 11081,
       "protocol_version": "1.5.3"
     }
-
 
 If you see `null` after waiting for a few minutes, then your upgrade staging was not executed successfully.
