@@ -3,28 +3,37 @@ We are requesting that all Casper Mainnet participants stage the upgrade of thei
 
 DO NOT restart the node, only run the commands provided. The upgrade will automatically occur at the activation point.
 
-## 1.5.2 Release
-Upgrade to Fast Sync capability 
+## 1.5.3 Release
+Security update and various bug fixes from 1.5.2.  Look at release notes for more information. 
 
-For this upgrade to protocol version 1.5.2, the activation point is `Era 10553`, which will be approximately around:
+For this upgrade to protocol version 1.5.3, the activation point is `Era 11081`, which will be approximately around:
 
-* 2023-08-29 13:04 UTC
-* 2023-08-29 05:04 US/PACIFIC
-* 2023-08-29 09:04 US/EASTERN
-* 2023-08-29 14:04 EUROPE/ZURICH
-* 2023-08-29 21:04 ASIA/HONG_KONG
+* 2023-10-12 12:22 UTC	
+* 2023-10-12 05:22 US/Pacific
+* 2023-10-12 08:22 US/Eastern
+* 2023-10-12 14:22 EU/Zurich
+* 2023-10-12 20:22 Hong Kong
 
 # Upgrade Staging Instructions
 
-The process to upgrade your node is very straightforward. Log in to your node, and execute the following two commands.
+All upgrades after this one will use node_util.py.  The following command is all that is needed to stage the upgrade:
+
+`sudo -u casper /etc/casper/node_util.py stage_protocols casper.conf`
+
+IF you receive: `sudo: /etc/casper/node_util.py: command not found`, then you have a VERY old version on `casper-node-launcher`.  
+You should update your server to 20.04 or 22.04 and latest version of casper-node-launcher prior to the next upgrade.
+Details are on [docs.casper.network](https://docs.casper.network/operators/setup/)
+
+# OLD Upgrade process
+**ONLY use this if `node_util.py` did not work above.**
 
 1. Before running the upgrade, view the script with this command (optional):
 
-    `curl -s genesis.casperlabs.io/casper/1_5_2/stage_upgrade.sh`
+    `curl -s genesis.casperlabs.io/casper/1_5_3/stage_upgrade.sh`
 
 2. Download and execute the upgrade:
 
-    `cd ~; curl -sSf genesis.casperlabs.io/casper/1_5_2/stage_upgrade.sh | sudo bash -`
+    `cd ~; curl -sSf genesis.casperlabs.io/casper/1_5_3/stage_upgrade.sh | sudo bash -`
 
 # Verifying Successful Staging
 
@@ -36,8 +45,8 @@ You should expect this output if properly staged, prior to upgrading:
 
     $ curl -s localhost:8888/status | jq .next_upgrade
     {
-      "activation_point": 10553,
-      "protocol_version": "1.5.2"
+      "activation_point": 11081,
+      "protocol_version": "1.5.3"
     }
 
 
