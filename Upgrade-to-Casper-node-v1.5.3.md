@@ -37,14 +37,14 @@ Details are on [docs.casper.network](https://docs.casper.network/operators/setup
 
 # Verify no IPv6 address in config.toml
 
-Older scripts in `casper-node-launcher` prior to `1.0.4` changed to return IPv6 addresses.  If you have this enabled on your server and have not updated it is possible that automatic generation of IP address is wrong.
+The providers used in scripts older than `casper-node-launcher` version `1.0.4` changed to return IPv6 addresses.  If you have this enabled on your server and have not updated it is possible that automatic generation of IP address is using IPv6 and not compatible with the Casper network. This will leave your node isolated after the upgrade.
 
 You can grep the config file to look at what is set with `grep -R public_address /etc/casper/1_5_3/config.toml`
 
     $ grep -R public_address /etc/casper/1_5_3/config.toml
     public_address = '3.141.141.131:0'
 
-Notice a normal IPv4 address in the format `XXX.XXX.XXX.XXX:0`.  If you see something like `2b02:c307:2042:360::1:0` then you have a bad IP.  Edit `/etc/casper/1_5_3/config.toml` and change `public_address` to hold your nodes public IP and don't forget the trailing `:0`.
+Notice a normal IPv4 address in the format `XXX.XXX.XXX.XXX:0`.  If you see something like `2b02:c307:2042:360::1:0` then you have a bad IP.  Edit `/etc/casper/1_5_3/config.toml` and change `public_address` to hold your nodes public IPv4 address and don't forget the trailing `:0`.
 
 # Verifying Successful Staging
 
