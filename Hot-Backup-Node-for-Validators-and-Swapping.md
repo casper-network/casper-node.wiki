@@ -1,1 +1,1 @@
-This content has been moved to the [Casper Documentation](https://docs.casper.network/operators/advanced-topics/moving-node/).
+This content has been moved to the [Casper Documentation](https://docs.casper.network/operators/maintenance/moving-node/).
