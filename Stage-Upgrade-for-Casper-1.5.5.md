@@ -8,11 +8,11 @@ Increased block speed and various bug fixes from 1.5.3.  Look at release notes f
 
 For this upgrade to protocol version 1.5.5, the activation point is `Era 12150`, which will be approximately around:
 
-* 2024-01-04 15:46 UTC
-* 2024-01-04 07:46 US/Pacific
-* 2024-01-04 10:46 US/Eastern
-* 2024-01-04 16:46 Europe/Zurich
-* 2024-01-04 23:46 Asia/Hong_Kong
+* 2024-01-09 15:46 UTC
+* 2024-01-09 07:46 US/Pacific
+* 2024-01-09 10:46 US/Eastern
+* 2024-01-09 16:46 Europe/Zurich
+* 2024-01-09 23:46 Asia/Hong_Kong
 
 # Upgrade Staging Instructions
 
