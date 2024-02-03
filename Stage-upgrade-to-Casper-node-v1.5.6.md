@@ -24,7 +24,7 @@ For this upgrade to protocol version 1.5.6, the activation point is `Era 12509`,
 
     `cd ~; curl -sSf genesis.casperlabs.io/casper/1_5_6/stage_upgrade.sh | sudo bash -`
 
-Since we delayed 1_5_5 upgrade to not have it activate, this deletes 1_5_5 if it exists. And then stages both 1_5_5 and 1_5_6. The 1_5_5 will immediately jump to 1_5_6 at the upgrade activation point. This is done because we pushed the 1_5_6 upgrade out into the future to stop it from activating until the 1_5_6 release. By staging both, a restart is NOT needed.
+Since we delayed 1_5_5 upgrade to not have it activate, this deletes 1_5_5 if it exists. And then stages both 1_5_5 and 1_5_6. The 1_5_5 will immediately jump to 1_5_6 at the upgrade activation point. This is done because we pushed the 1_5_5 upgrade out into the future to stop it from activating until the 1_5_6 release. By staging both, a restart is NOT needed.
 
 # Verify no IPv6 address in config.toml
 
