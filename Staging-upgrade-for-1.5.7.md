@@ -8,6 +8,7 @@ We am expecting that you node is recent and has a node_util.py. If this is not t
 Instructions to stage:
 
 (Not required, but good for troubleshooting to have clean log history to start from.)
+
 `sudo /etc/casper/node_util.py rotate_logs`
 
 `sudo -u casper /etc/casper/node_util.py stage_protocols casper.conf`
