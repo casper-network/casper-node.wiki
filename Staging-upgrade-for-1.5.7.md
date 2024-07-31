@@ -15,3 +15,6 @@ Please wait until consensus is formed to restart the network before running the 
 
 `sudo /etc/casper/node_util.py force_run_version 1_5_7`
 
+If you are staging this late, put a recent trusted_hash in the `/etc/casper/1_5_7/config.toml` to make sure you latch on.
+
+If you are a validator, make sure you have not been evicted: https://docs.casper.network/operators/becoming-a-validator/recovering/
