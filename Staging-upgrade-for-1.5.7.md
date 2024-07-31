@@ -11,5 +11,7 @@ Instructions to stage:
 
 `sudo /etc/casper/node_util.py rotate_logs`
 
+Please wait until consensus is formed to restart the network before running the last step to start the node.
+
 `sudo /etc/casper/node_util.py force_run_version 1_5_7`
 
