@@ -5,7 +5,7 @@ This is an immediate upgrade and the network will resume one 67+% of validator s
 
 We am expecting that you node is recent and has a node_util.py. If this is not the case, contact for custom instructions.
 
-Instructions to stage:
+## Instructions to stage:
 
 `sudo -u casper /etc/casper/node_util.py stage_protocols casper.conf`
 
@@ -14,6 +14,8 @@ Instructions to stage:
 Please wait until consensus is formed to restart the network before running the last step to start the node.
 
 `sudo /etc/casper/node_util.py force_run_version 1_5_7`
+
+## Late staging recovery
 
 If you are staging this late, put a recent trusted_hash in the `/etc/casper/1_5_7/config.toml` to make sure you latch on.
 
