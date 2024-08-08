@@ -14,6 +14,20 @@ This should occur at approximately:
 
 `sudo -u casper /etc/casper/node_util.py stage_protocols casper.conf`
 
+## Verification of staging:
+
+`/etc/casper/node_util.py watch`
+
+Should show:
+
+`Next Upgrade: {'activation_point': 14653, 'protocol_version': '1.5.8'}`
+
+Binary verification:
+
+$`sha512sum /var/lib/casper/bin/1_5_8/casper-node`
+
+`3f3f7776da50f6de76d75ae05ec44f5e9363dc1bf27eafd24633609b3c01573166a2398cd9e86798a274f1acd9ca2b821537da8ba1b0c5b1961a365b0546b5c8  /var/lib/casper/bin/1_5_8/casper-node`
+
 ## Late staging recovery
 
 If you are staging this late, put a recent trusted_hash in the `/etc/casper/1_5_8/config.toml` to make sure you latch on.
