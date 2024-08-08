@@ -1,5 +1,5 @@
 ## 1.5.8 Release
-This is an rapid update to include some regressions from Rust dependency libraries and change configuration.
+This is an rapid update to include some regressions from Rust dependency libraries and auction configuration changes.
 
 Activation will occur at Era: 14653
 
