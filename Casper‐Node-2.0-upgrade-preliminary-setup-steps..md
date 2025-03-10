@@ -14,7 +14,7 @@ If your node is running 20.04 or newer, it will be compatible with 2.0 casper-no
 
  The old `repo.casperlabs.io` debian repo has been shut down. There is no secure way to point to a new repo without manual steps.  
  
- Load (repo.casper.network)[https://repo.casper.network] in your browser and follow the steps listed. These will setup your node to pull debian packages for 2.0 staging.
+ Load [repo.casper.network](https://repo.casper.network) in your browser and follow the steps listed. These will setup your node to pull debian packages for 2.0 staging.
 
 # New staging location
 
