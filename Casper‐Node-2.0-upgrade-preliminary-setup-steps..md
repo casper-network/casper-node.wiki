@@ -24,6 +24,6 @@ No functional changes are needed for `casper-node-launcher` so this can also be 
 
 ```bash
 cd /etc/casper/network_configs
-curl -JLO https://genesis.casper.network/casper/casper.conf
-curl -JLO https://genesis.casper.network/casper/casper-test.conf
+sudo -u casper curl -JLO https://genesis.casper.network/casper/casper.conf
+sudo -u casper curl -JLO https://genesis.casper.network/casper/casper-test.conf
 ```
