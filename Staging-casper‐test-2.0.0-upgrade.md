@@ -11,7 +11,9 @@ CET 2025-03-18 15:30
 
 It is assumed that [preliminary steps have already been completed](https://github.com/casper-network/casper-node/wiki/Casper%E2%80%90Node-2.0-upgrade-preliminary-setup-steps)
 
-# Install casper-sidecar 1.0.3 to provide RPC services post upgrade
+# Install casper-sidecar 
+
+casper-sidecar 1.0.3 will provide RPC services post upgrade
 
 ```
 sudo apt update
