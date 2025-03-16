@@ -18,7 +18,7 @@ casper-client 3.0.1 is compatible with casper-node 2.0.0
 
 ```
 sudo apt update
-sudp apt install casper-sidecar casper-client
+sudo apt install casper-sidecar casper-client
 ```
 
 # Stage the casper-node 2.0.0 
