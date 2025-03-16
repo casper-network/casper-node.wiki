@@ -11,13 +11,14 @@ CET 2025-03-18 15:30
 
 It is assumed that [preliminary steps have already been completed](https://github.com/casper-network/casper-node/wiki/Casper%E2%80%90Node-2.0-upgrade-preliminary-setup-steps)
 
-# Install casper-sidecar 
+# Install casper-sidecar and casper-client
 
 casper-sidecar 1.0.3 will provide RPC services post upgrade
+casper-client 3.0.1 is compatible with casper-node 2.0.0
 
 ```
 sudo apt update
-sudp apt install casper-sidecar
+sudp apt install casper-sidecar casper-client
 ```
 
 # Stage the casper-node 2.0.0 
@@ -26,8 +27,10 @@ sudp apt install casper-sidecar
 sudo -u casper /etc/casper/node_util.py stage_protocols casper-test.conf
 ```
 
-TODO: Casper client install.
-
+After staging you can run `/etc/casper/node_util.py watch` and should see the upgrade line as:
+```
+Next Upgrade: {'activation_point': 17220, 'protocol_version': '2.0.0'}
+```
 
 
 
