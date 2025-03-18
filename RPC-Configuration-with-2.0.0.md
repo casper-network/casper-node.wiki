@@ -2,7 +2,7 @@ The sidecar replaces the node for RPC serving.  Two configurations are required 
 
 casper-node config located in `/etc/casper/<protocol_version>/config.toml`
 
-qps_limit is for binary port. For high RPC node volume you might increase this to 1500. We have been configuring it to 3x the RPC limit for nodes such as this as one RPC request has 1-n binary port calls.
+qps_limit is for binary port. For high RPC node volume you might increase this to 1500. We have been configuring it to 3x the RPC limit for high RPC volume nodes as one RPC request has 1-n binary port calls.
 
 `allow_request_get_all_values = true` will allow expensive calls such as auction_info to go through. It is safest to have as false for performance of the node, but might need enabled based on use cases.
 
