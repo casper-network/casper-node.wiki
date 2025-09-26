@@ -2,7 +2,10 @@ Protocol version `2.0.4` upgrade will occur at **Era 19665**, around **2025-10-0
 
 ---
 **Note**: As we have been communicating for some time, staging this upgrade requires **Ubuntu 22.04**, **24.04**, or **Debian 13**.  
-If your node is running **Ubuntu 20.04**, you must upgrade the OS or create a new upgraded node and sync then [move your node](https://docs.casper.network/operators/maintenance/moving-node).
+If your node is running **Ubuntu 20.04**, you must either:
+
+ - upgrade the OS in places
+ - or create a new upgraded node and sync then [move your node](https://docs.casper.network/operators/maintenance/moving-node).
 
 You can confirm your OS version with:
 
