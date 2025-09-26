@@ -49,3 +49,13 @@ cd /var/lib/casper/bin/2_0_4
   ```
   ./casper-node: error while loading shared libraries: libssl.so.3: cannot open shared object file: No such file or directory
   ```
+
+# casper-client
+
+New guardrails for staking are in place along with the `casper-client` version 5.0.0.
+
+`sudo apt install casper-client` should upgrade you to 5.0.0 if you have not done so prior to this release.
+
+# casper-sidecar
+
+If running RPC, make sure to check for sidecar updates as well with `sudo apt install casper-sidecar`.
