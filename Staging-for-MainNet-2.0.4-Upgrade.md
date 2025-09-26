@@ -1,4 +1,3 @@
-# Staging for MainNet 2.0.4 Upgrade
 Protocol version `2.0.4` upgrade will occur at **Era 19665**, around **2025-10-01 12:46 UTC**.
 
 ---
