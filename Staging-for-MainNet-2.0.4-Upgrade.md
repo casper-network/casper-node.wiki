@@ -1,4 +1,4 @@
-Protocol version `2.0.4` upgrade will occur at **Era 19665**, around **2025-10-01 12:46 UTC**.
+Protocol version `2.0.4` upgrade will occur at **Era 19665**, around **2025-10-01 14:46 UTC**.
 
 ---
 **Note**: As we have been communicating for some time, staging this upgrade requires **Ubuntu 22.04**, **24.04**, or **Debian 13**.  
