@@ -22,6 +22,10 @@ Release:        20.04
 Codename:       focal
 ```
 
+## Repo for software
+
+Make sure you are also using jammy repo with instructions at [[text](https://repo.casper.network/)](https://repo.casper.network/).
+
 ---
 
 ## Staging the Upgrade
