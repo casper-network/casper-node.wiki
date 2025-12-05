@@ -1,7 +1,8 @@
 Protocol version `2.1.1` upgrade will occur at **Era 20517**, around **2025-12-11 14:55 UTC**.
 
-Summary of changes on release: https://github.com/casper-network/casper-node/releases/tag/v2.1.1
-
+Summary of changes in this upgrade:
+- https://github.com/casper-network/casper-node/releases/tag/v2.1.1
+- https://github.com/casper-network/casper-node/releases/tag/v2.1.0
 ---
 
 ## Staging the Upgrade
