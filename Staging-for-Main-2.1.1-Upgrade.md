@@ -13,7 +13,7 @@ sudo -u casper casper-node-util stage_protocols casper.conf
 
 ALERT: When you upgrade the `casper-node-launcher` software, it does restart the node.
 
-Note: the latest version of `casper-node-launcher` installs `casper-node-util` this can also be installed with `sudo apt install casper-node-util`. If you do not want to install, you can still use the deprecated `/etc/casper/node_util.py` with `sudo -u casper /etc/casper/node_util.py stage_protocols casper.conf`. 
+Note: the latest version of `casper-node-launcher` installs `casper-node-util` this can also be installed with `sudo apt install casper-node-util`, without restarting the node. If you do not want to install, you can still use the deprecated `/etc/casper/node_util.py` with `sudo -u casper /etc/casper/node_util.py stage_protocols casper.conf`. 
 
 
 
