@@ -1,6 +1,6 @@
 Protocol version 2.2.0 upgrade will occur at Era 21742, around 2026-03-23 16:02 UTC.
 
-Summary of changes in this upgrade: [[text](https://github.com/casper-network/casper-node/releases/tag/v2.2.0)](https://github.com/casper-network/casper-node/releases/tag/v2.2.0)
+Summary of changes in this upgrade: [https://github.com/casper-network/casper-node/releases/tag/v2.2.0](https://github.com/casper-network/casper-node/releases/tag/v2.2.0)
 
 Staging the Upgrade
 
