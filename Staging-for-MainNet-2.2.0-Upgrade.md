@@ -16,4 +16,4 @@ This should show 2_1_1 already staged and 2_2_0 now staging.
 
 casper-node-util watch
 
-Should show: Next Upgrade: `{'activation_point': 21742, 'protocol_version': '2.2.0'}`
+Should show: `Next Upgrade: {'activation_point': 21742, 'protocol_version': '2.2.0'}`
