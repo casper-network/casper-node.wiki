@@ -26,9 +26,10 @@ We can use the follow to get the latest version with no new line for downloading
 Process to pull down TestNet DB tip archive:
 
 ```
-# Make sure you are in this directory before deleting everything below
+# Delete existing db files
+rm -rf /var/lib/casper/casper-node/casper-test/*
+
 cd /var/lib/casper/casper-node/casper-test
-rm -rf *
 
 # Download and decompress the global-state DB
 DOWNLOAD_URL=$(curl -s https://genesis.casper.network/casper-test/backup/versions | head -n 1 | tr -d '\n\r')
@@ -43,9 +44,11 @@ curl -s --output - "$DOWNLOAD_URL" | zstd -d --long=31 | sudo -u casper tar -xv
 
 Process to pull down MainNet DB tip archive:
 
-```# Make sure you are in this directory before deleting everything below
+```
+# Delete existing db files
+rm -rf /var/lib/casper/casper-node/casper/*
+
 cd /var/lib/casper/casper-node/casper
-rm -rf *
 
 # Download and decompress the global-state DB
 DOWNLOAD_URL=$(curl -s https://genesis.casper.network/casper/backup/versions | head -n 1 | tr -d '\n\r')
