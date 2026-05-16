@@ -1,6 +1,6 @@
 Protocol version `2.2.1` upgrade will occur at Era `22426`, around 2026-05-19 14:46 UTC.
 
-Summary of changes in this upgrade: TBA
+Summary of changes in this upgrade: TBA (security upgrade)
 
 ## Staging the Upgrade
 
